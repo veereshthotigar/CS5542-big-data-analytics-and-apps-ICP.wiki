@@ -20,7 +20,7 @@ Basic NLP (Tokenization, Lemmatization) on top of image captions, the images Sta
 
 ## Code explanation:
 
-For Tokenization, Lemmatization
+- For Tokenization, Lemmatization
 
 `//Reading a file
 File captions = new File("/home/vthotigar/Flickr8k/token.txt");
@@ -33,8 +33,7 @@ String word = token.get(CoreAnnotations.TextAnnotation.class);
 String lemma = token.get(CoreAnnotations.LemmaAnnotation.class);`
 
 `//image copy
-if(lemma.equals("chair")){
-
+         if(lemma.equals("chair")){
                             Pattern pattern = Pattern.compile("[0-9a-z_]*.jpg");
                             Matcher matcher = pattern.matcher(caption);
                             if (matcher.find()){
@@ -64,6 +63,13 @@ if(lemma.equals("chair")){
                             }
                         }`
 
+- Sift feature extraction code
+`sift = cv2.xfeatures2d.SIFT_create()
+kp, des = sift.detectAndCompute(img_building, None)
+img_kp = cv2.drawKeypoints(img_building, kp, img_building)
+
+plt.figure(figsize=(15, 15))
+plt.imshow(img_kp); plt.show()`
 
 ## Output:
 
