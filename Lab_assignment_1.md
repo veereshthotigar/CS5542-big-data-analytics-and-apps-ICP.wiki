@@ -33,8 +33,7 @@ String word = token.get(CoreAnnotations.TextAnnotation.class);
 String lemma = token.get(CoreAnnotations.LemmaAnnotation.class);`
 
 `if(lemma.equals("chair")){
-
-                            Pattern pattern = Pattern.compile("[0-9a-z_]*.jpg");
+Pattern pattern = Pattern.compile("[0-9a-z_]*.jpg");
                             Matcher matcher = pattern.matcher(caption);
                             if (matcher.find()){
                                 chairImageList.add(matcher.group(0));
