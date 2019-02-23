@@ -15,10 +15,16 @@
 Basic NLP (Tokenization, Lemmatization) on top of image captions, the images Statistics based on each word after the processing, images based on words in project theme and perform SIFT Feature Extraction.
 
 ## Approach:
-
+- Used Stanford education NLP library to perform Tokenization, Lemmatization
+- Used SIFT feature extraction
 
 ## Code explanation:
 
+For Tokenization, Lemmatization
+`//Reading a file
+        File captions = new File("/home/vthotigar/Flickr8k/token.txt");
+        BufferedReader bf = new BufferedReader(new FileReader(captions));
+        String caption;`
 
 ## Output:
 
