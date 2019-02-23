@@ -21,10 +21,12 @@ Basic NLP (Tokenization, Lemmatization) on top of image captions, the images Sta
 ## Code explanation:
 
 For Tokenization, Lemmatization
+
 `//Reading a file
         File captions = new File("/home/vthotigar/Flickr8k/token.txt");
         BufferedReader bf = new BufferedReader(new FileReader(captions));
         String caption;`
+
 
 ## Output:
 
