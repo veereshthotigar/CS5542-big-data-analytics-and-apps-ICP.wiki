@@ -23,9 +23,45 @@ Basic NLP (Tokenization, Lemmatization) on top of image captions, the images Sta
 For Tokenization, Lemmatization
 
 `//Reading a file
-        File captions = new File("/home/vthotigar/Flickr8k/token.txt");
-        BufferedReader bf = new BufferedReader(new FileReader(captions));
-        String caption;`
+File captions = new File("/home/vthotigar/Flickr8k/token.txt");
+BufferedReader bf = new BufferedReader(new FileReader(captions));
+String caption;`
+
+` // this is the text of the token
+String word = token.get(CoreAnnotations.TextAnnotation.class);
+ // this is the POS tag of the token
+String lemma = token.get(CoreAnnotations.LemmaAnnotation.class);`
+
+`if(lemma.equals("chair")){
+
+                            Pattern pattern = Pattern.compile("[0-9a-z_]*.jpg");
+                            Matcher matcher = pattern.matcher(caption);
+                            if (matcher.find()){
+                                chairImageList.add(matcher.group(0));
+                                Path temp = Files.copy(Paths.get("/home/vthotigar/Flickr8k/Flicker8k_Dataset/" + matcher.group(0)), Paths.get("/home/vthotigar/Flickr8k/data/chair/" + matcher.group(0)), REPLACE_EXISTING);
+                            }
+                        }
+                        if(lemma.equals("headphone")){
+
+                            Pattern pattern = Pattern.compile("[0-9a-z_]*.jpg");
+                            Matcher matcher = pattern.matcher(caption);
+                            if (matcher.find()){
+                                hpImageList.add(matcher.group(0));
+                                Path temp = Files.copy(Paths.get("/home/vthotigar/Flickr8k/Flicker8k_Dataset/" + matcher.group(0)), Paths.get("/home/vthotigar/Flickr8k/data/headphone/" + matcher.group(0)), REPLACE_EXISTING);
+
+
+                            }
+                        }
+                        if(lemma.equals("saxophone")){
+
+                            Pattern pattern = Pattern.compile("[0-9a-z_]*.jpg");
+                            Matcher matcher = pattern.matcher(caption);
+                            if (matcher.find()){
+                                spImageList.add(matcher.group(0));
+                                Path temp = Files.copy(Paths.get("/home/vthotigar/Flickr8k/Flicker8k_Dataset/" + matcher.group(0)), Paths.get("/home/vthotigar/Flickr8k/data/saxophone/" + matcher.group(0)), REPLACE_EXISTING);
+
+                            }
+                        }`
 
 
 ## Output:
