@@ -32,8 +32,10 @@ String word = token.get(CoreAnnotations.TextAnnotation.class);
  // this is the POS tag of the token
 String lemma = token.get(CoreAnnotations.LemmaAnnotation.class);`
 
-`if(lemma.equals("chair")){
-Pattern pattern = Pattern.compile("[0-9a-z_]*.jpg");
+`//image copy
+if(lemma.equals("chair")){
+
+                            Pattern pattern = Pattern.compile("[0-9a-z_]*.jpg");
                             Matcher matcher = pattern.matcher(caption);
                             if (matcher.find()){
                                 chairImageList.add(matcher.group(0));
