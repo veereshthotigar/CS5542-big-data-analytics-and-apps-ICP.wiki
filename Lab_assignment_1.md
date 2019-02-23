@@ -61,7 +61,7 @@ if (matcher.find()){ spImageList.add(matcher.group(0));
 
 - Sift feature extraction code
 
-`sift = cv2.xfeatures2d.SIFT_create() kp, \n des = sift.detectAndCompute(img_building, None) \n img_kp = cv2.drawKeypoints(img_building, kp, img_building) \n plt.figure(figsize=(15, 15)) plt.imshow(img_kp); plt.show()`
+`sift = cv2.xfeatures2d.SIFT_create() kp,  des = sift.detectAndCompute(img_building, None)  img_kp = cv2.drawKeypoints(img_building, kp, img_building) plt.figure(figsize=(15, 15)) plt.imshow(img_kp); plt.show()`
 
 ## Output:
 
