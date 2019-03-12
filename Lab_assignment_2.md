@@ -28,11 +28,26 @@ Generating the captions using Show and Tell model for the dataset of the indoor 
 
 ![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_2/document/beam_size_4.png)
 
+- Code for Accuracy in BLEU
+![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_2/document/bleu.png)
+
+- Code for Accuracy in Cider
+![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_2/document/cider.png)
+
+- Code for Accuracy in Meteor
+![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_2/document/meteor.png)
+
+- Code for Accuracy in Rogue
+![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_2/document/rouge.png)
+
 ## Output:
 
--Captions generation with beam size 4
+- Captions generation with beam size 4
 
 ![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_2/document/show_tell_model.png)
+
+- Accuracy in BLEU, CIDER, METEOR and ROGUE measures. 
+![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_2/document/accuracy.jpeg)
 
 ## References:
 
