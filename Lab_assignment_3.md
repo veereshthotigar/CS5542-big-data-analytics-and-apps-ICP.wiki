@@ -46,5 +46,7 @@ Downloaded the Flicker8k dataset and randomly pooled out 1011 images along with 
 
 * Show and Tell Model Tutorial PPT : https://umkc.box.com/s/d64c1wkij58xbw7xsrvvmsc7nr4h68ow
 * Show and Tell Model Source Code : https://umkc.box.com/s/6oxwvogjtbr6pvdvbhohon2twp4fv3r6
-* SciKit Learn ML-Clustering Algorithms : https://scikit-learn.org/stable/modules/clustering.html
-* Example of Clustering Usage : http://tweettopicexplorer.neoformix.com/#n=NYTimes
+* SciKit Learn ML-Clustering Algorithms : 
+https://scikit-learn.org/stable/modules/clustering.html
+* Example of Clustering Usage : 
+http://tweettopicexplorer.neoformix.com/#n=NYTimes
