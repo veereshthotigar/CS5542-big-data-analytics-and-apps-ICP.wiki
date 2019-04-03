@@ -44,7 +44,7 @@ Downloaded the Flicker8k dataset and randomly pooled out 1011 images along with 
 
 ![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/feature_extraction_2.png)
 
-### Generate Discriptions
+### Generate Descriptions
 
 - Code
 
@@ -58,6 +58,25 @@ Downloaded the Flicker8k dataset and randomly pooled out 1011 images along with 
 
 ![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/descriptions_2.png)
 
+### Model Training
+
+- Code
+
+![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/model_train_1.1.png)
+
+![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/model_train_1.2.png)
+
+- Output
+
+![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/model_train_2.png)
+
+### Caption generator
+
+![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/caption_generator_2.png)
+
+### Evaluation
+
+![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/evaluation_2.png)
 
 # Data Analytics based on Unsupervised Learning
 
