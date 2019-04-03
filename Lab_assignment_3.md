@@ -10,9 +10,13 @@
 * Mail Id: srtwr@mail.umkc.edu
 
 ### Professor: Dr.Yug Yung Lee.
+
 ### Course: CS5542-Big data analytics and applications.
+
 ## Objective:
-Creating our own Show and Tell Model using flicker1k dataset. 
+
+Creating our own Show and Tell Model on the flicker8k dataset and data Analytics based on Unsupervised Learning
+
 
 ## Approach:
  - Extracted the feature on the whole dataset
@@ -40,6 +44,8 @@ Downloaded the Flicker8k dataset and randomly pooled out 1011 images along with 
 
 ## References:
 
-* Show and Tell Model Tutorial PPT : https://umkc.box.com/s/d64c1wkij58xbw7xsrvvmsc7nr4h68owShow and Tell Model Source Code :https://umkc.box.com/s/6oxwvogjtbr6pvdvbhohon2twp4fv3r6
-* SciKit Learn ML-Clustering Algorithms : https://scikit-learn.org/stable/modules/clustering.htmlExample of Clustering Usage : http://tweettopicexplorer.neoformix.com/#n=NYTimes
+* Show and Tell Model Tutorial PPT : https://umkc.box.com/s/d64c1wkij58xbw7xsrvvmsc7nr4h68ow
+* Show and Tell Model Source Code :https://umkc.box.com/s/6oxwvogjtbr6pvdvbhohon2twp4fv3r6
+* SciKit Learn ML-Clustering Algorithms : https://scikit-learn.org/stable/modules/clustering.html
+* Example of Clustering Usage : http://tweettopicexplorer.neoformix.com/#n=NYTimes
 
