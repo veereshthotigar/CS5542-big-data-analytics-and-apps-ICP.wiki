@@ -12,44 +12,34 @@
 ### Professor: Dr.Yug Yung Lee.
 ### Course: CS5542-Big data analytics and applications.
 ## Objective:
-Generating the captions using Show and Tell model for the dataset of the indoor activity,
+Creating our own Show and Tell Model using flicker1k dataset. 
 
 ## Approach:
-- Used Show and Tell model
-- Used beam size 4
+ - Extracted the feature on the whole dataset
+ - Generated the description from the tokens dataset
+ - Trained the model on train dataset
+ - Generate the new captions on train data
+ - Evaluate the model train and test data
+ - K-Means Clustering the dataset ( Data Analytics based on Unsupervised Learning )
+
+## Dataset explanation:
+
+Downloaded the Flicker8k dataset and randomly pooled out 1011 images along with tokens, further it is divided into testing and training data of 308 and 705 respectively.
+
+# Image Caption Generator
 
 ## Code explanation:
 
-- Dataset input path
+## Output:
 
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_2/document/input_path.png)
+# Data Analytics based on Unsupervised Learning
 
-- Beam size = 4
-
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_2/document/beam_size_4.png)
-
-- Code for Accuracy in BLEU
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_2/document/bleu.png)
-
-- Code for Accuracy in Cider
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_2/document/cider.png)
-
-- Code for Accuracy in Meteor
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_2/document/meteor.png)
-
-- Code for Accuracy in Rogue
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_2/document/rouge.png)
+## Code explanation:
 
 ## Output:
 
-- Captions generation with beam size 4
-
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_2/document/show_tell_model.png)
-
-- Accuracy in BLEU, CIDER, METEOR and ROGUE measures. 
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_2/document/accuracy.jpeg)
-
 ## References:
 
-* https://arxiv.org/pdf/1612.07600.pdf
+* Show and Tell Model Tutorial PPT : https://umkc.box.com/s/d64c1wkij58xbw7xsrvvmsc7nr4h68owShow and Tell Model Source Code :https://umkc.box.com/s/6oxwvogjtbr6pvdvbhohon2twp4fv3r6
+* SciKit Learn ML-Clustering Algorithms : https://scikit-learn.org/stable/modules/clustering.htmlExample of Clustering Usage : http://tweettopicexplorer.neoformix.com/#n=NYTimes
 
