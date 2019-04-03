@@ -80,6 +80,15 @@ Downloaded the Flicker8k dataset and randomly pooled out 1011 images along with 
 
 # Data Analytics based on Unsupervised Learning
 
+- Code
+
+![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/kmeans_1.png)
+
+- Output
+
+![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/kmeans_2.png)
+
+![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_3/screenshots/kmeans_3.png)
 
 ## References:
 
