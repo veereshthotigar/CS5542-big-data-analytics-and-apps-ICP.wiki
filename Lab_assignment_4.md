@@ -1,11 +1,11 @@
 # Team Details:
-1. Name: Veeresha Thotigar
-2. Class ID: 26
-3. Mail Id: vmt9mm@mail.umkc.edu
+ Name: Veeresha Thotigar
+ Class ID: 26
+ Mail Id: vmt9mm@mail.umkc.edu
 
-1. Name: Sai Sampath Kumar Raigiri
-2. Class Id: 22
-3. Mail Id: srtwr@mail.umkc.edu
+ Name: Sai Sampath Kumar Raigiri
+ Class Id: 22
+ Mail Id: srtwr@mail.umkc.edu
 
 ### Objective:
 Creating our own hybrid model (SIFT and CNN) to extract features from the image dataset and using NLTP to generate image captions based on key descriptors, features extracted. 
@@ -70,11 +70,6 @@ Later on, the dataset is resampled to training and test dataset
 ### Caption generator
 
 ![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_4/screenshots/caption_generator_2.png)
-
-### Evaluation
-
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_4/screenshots/evaluation_2.png)
-
 
 ## References:
 
