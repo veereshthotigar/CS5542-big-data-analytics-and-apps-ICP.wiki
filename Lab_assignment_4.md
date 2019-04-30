@@ -37,9 +37,9 @@ Later on, the dataset is resampled to training and test dataset
 
 - Output
 
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_4/screenshots/feature_extraction_3.png)
+![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_4/screenshots/features1.png)
 
-![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_4/screenshots/feature_extraction_2.png)
+![](https://github.com/veereshthotigar/CS5542-big-data-analytics-and-apps-ICP/blob/master/Lab_4/screenshots/features2.png)
 
 ### Generate Descriptions
 
