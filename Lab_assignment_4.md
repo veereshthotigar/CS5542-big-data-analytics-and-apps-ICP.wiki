@@ -1,10 +1,10 @@
 # Team Details:
- Name: Veeresha Thotigar
- Class ID: 26
+ Name: Veeresha Thotigar,
+ Class ID: 26,
  Mail Id: vmt9mm@mail.umkc.edu
 
- Name: Sai Sampath Kumar Raigiri
- Class Id: 22
+ Name: Sai Sampath Kumar Raigiri,
+ Class Id: 22,
  Mail Id: srtwr@mail.umkc.edu
 
 ### Objective:
